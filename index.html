@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>開檯 · 港式麻雀計數 — 技術支援與常見問題</title>
+  <style>
+    :root {
+      --bg: #F4F1EA;
+      --card: #FFFFFF;
+      --jade-900: #0F3B2C;
+      --jade-800: #164E3B;
+      --jade-100: #E6F3EE;
+      --gold-700: #9A671F;
+      --border: #E5E0D5;
+      --text: #1C1B18;
+      --muted: #5C5952;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang HK", "Noto Sans TC", sans-serif;
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(165deg, var(--jade-800), var(--jade-900));
+      color: #FAF8F2;
+      padding: 40px 20px 34px;
+      text-align: center;
+    }
+    .tile {
+      width: 56px;
+      height: 62px;
+      margin: 0 auto 14px;
+      border-radius: 12px;
+      background: #FAF8F2;
+      color: #1E6B52;
+      font-size: 32px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 0 #318666, 0 8px 20px rgba(0,0,0,0.22);
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    .sub { margin: 0; opacity: 0.85; font-size: 15px; }
+    main {
+      max-width: 720px;
+      margin: -18px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(15, 59, 44, 0.05);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--jade-800);
+    }
+    h3 {
+      margin: 14px 0 4px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 14.5px; }
+    ul { margin: 6px 0 10px; padding-left: 20px; color: var(--muted); font-size: 14.5px; }
+    li { margin-bottom: 5px; }
+    .btn {
+      display: inline-block;
+      background: var(--jade-800);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      margin-right: 8px;
+      margin-top: 6px;
+    }
+    .btn-outline {
+      background: var(--jade-100);
+      color: var(--jade-800);
+    }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: #8A857B;
+      padding: 8px 16px 32px;
+    }
+    footer a { color: var(--jade-800); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="tile" aria-hidden="true">發</div>
+    <h1>開檯 · 港式麻雀計數</h1>
+    <p class="sub">HoiToi Mahjong Scorekeeper — 技術支援與常見問題 (Support)</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>關於「開檯」About HoiToi</h2>
+      <p>「開檯」是一款專為港式廣東牌聚會設計的離線計分與記帳工具。不涉及任何真實金錢交易、線上對戰或賭博功能，所有牌局紀錄均完全儲存在你的裝置本機。</p>
+      <p><strong>English:</strong> HoiToi is an offline Hong Kong Mahjong scorekeeper and meal-splitting calculator for friendly gatherings. It contains no real-money wagering, online gambling, or payment processing. All data stays locally on your device.</p>
+      <ul>
+        <li>支援 8 / 10 / 13 番封頂、半辣上／辣辣上、全銃／半銃及自訂番數表</li>
+        <li>支援 4 人以上輪流上場換位、常用牌腳一鍵填入</li>
+        <li>支援彈性抽水模式（每贏 $8 抽 $1、百分比、定額、埋單抽水）及個別玩家「免水」</li>
+        <li>支援飯錢 / 宵夜先扣水箱再 AA 分攤、未食飯自動退水、一鍵分享精簡結算至 WhatsApp</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>常見問題 (FAQ)</h2>
+
+      <h3>1. 如何為個別唔食飯或只打幾圈的朋友設「免抽水」？</h3>
+      <p>在「開新局」或「換人執位」的玩家名單中，點擊該位玩家右側的「要抽水」切換為「免水 ✓」即可。結算時亦可隨時調整「有份食飯的人」名單並自動退回水錢。</p>
+
+      <h3>2. 換手機時如何轉移歷史牌局紀錄？</h3>
+      <p>打開 App 底部「規則抽水」頁，拉至最底點擊「匯出備份 JSON」儲存檔案；在新手機點擊「匯入備份 JSON」即可完整還原所有歷史牌局與規則。</p>
+
+      <h3>3. 「請作者飲杯茶」內購項目說明</h3>
+      <p>「開檯」全部核心功能均免費無廣告。「請作者飲杯茶」為純粹自願性質的消耗性打賞（透過 Apple App Store 安全處理），用以支持後續維護與開發新功能。</p>
+    </section>
+
+    <section class="card">
+      <h2>聯絡技術支援 (Contact Support)</h2>
+      <p>如遇到任何使用問題、計分規則建議或錯誤回報，歡迎透過以下頁面提交回饋，我們會盡快跟進回覆。</p>
+      <p>If you need help, want to report a bug, or have feature suggestions, please submit a support request below:</p>
+      <a class="btn" href="https://github.com/chan1507-stack/hoitoi-support/issues" target="_blank" rel="noopener">提交問題或建議 (Support &amp; Feedback)</a>
+      <a class="btn btn-outline" href="./privacy.html">私隱權政策 (Privacy Policy)</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 HoiToi Studio · <a href="./privacy.html">私隱權政策 Privacy Policy</a>
+  </footer>
+</body>
+</html>
